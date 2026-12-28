@@ -1,81 +1,63 @@
 # sale-cma
 
-[简体中文](README.zh-CN.md) · [How sales are judged](references/method.md) · [Sample report](examples/report.html)
+[简体中文](README.zh-CN.md) · [Full method](references/method.md) · [Running it](docs/running.md)
 
-**A project to study.** It shows one way to have an AI agent answer "what is this home worth?" from listing data and explain the answer: a low, a likely and a high value, the sales behind them, and what would change the number. Copy it, read how it works, and change it for your own market.
-
-The project has two parts. A written method tells the AI how an experienced agent reads comparable sales. A small Python script sorts the listing data, blocks conclusions the evidence does not support, and builds the report.
+**What is this home worth, and which sales say so?** This project shows one way to have an AI agent answer that question from listing data. It writes down how a real estate agent reads comparable sales, so the AI follows the same steps and shows its reasons.
 
 It covers condos, townhouses and single-family homes, and is written for Greater Boston.
 
-> **This is a reference, not a finished product.** It comes without support or a promise that it fits your market or your data. Every address and listing in it is made up. Check any value it suggests yourself. It is not an appraisal.
+> **This is a reference to study, not a finished product.** Copy it, see how it works, and change it for your own market. It includes no real listings and no access to any. It comes without support or a promise that it fits your data. Check any value it suggests yourself. It is not an appraisal.
 
-## What you need to run it
+## What the answer looks like
 
-- Listing data you are allowed to use, as a CSV file. Save an Excel file as CSV first. If you have access to a listing API that follows the RESO Web API standard, the script can pull the data for you.
-- Claude Code, Codex or another AI coding agent that can read files and run commands.
-- Python 3.11 or later. There is nothing else to install.
+[<img src="examples/report.png" width="720" alt="Sample report for a fictional condo: most likely value $680,000, range $660,000 to $700,000, based on five closed sales, with a note that $719,000 is not supported">](examples/report.png)
 
-This project does not include real listing data or access to any.
+The home and every sale in this report are made up. The full version also lists each sale, every adjustment with its reason, and what would change the number. To read it, download the project and open `examples/report.html` in a browser.
 
-**Check first:** read the terms of your data source and make sure they let you use the data this way, including with an AI service. Being able to see a listing online does not settle that. Apart from the optional `fetch` command, the script never goes online. Anything the AI reads is still sent to its provider.
+## How it thinks about value
+
+**1. The value comes from closed sales.** Those are prices buyers paid. An asking price is what a seller hopes for, so it is used for background and never goes into the value.
+
+**2. The date that counts is the day the price was agreed.** A sale that closed in June may carry an April price. If the agreement date is missing, the closing date stands in and is marked as an estimate.
+
+**3. Find the same kind of home first, then adjust.** A condo in an older walk-up and one in a new elevator building are different markets, even on the same street. No adjustment fixes a comp from the wrong market.
+
+**4. Adjust one difference at a time.** Size, parking, floor and fee each get their own amount and reason. Add them up without letting a plus cancel a minus. Above about 20 percent of the price, look for a better comp.
+
+**5. Condition can move the number a lot.** Two homes that match on paper can sell far apart. Look at the kitchen and baths of every comp. If nobody has been inside the home, say so and show what the value would be if it is more dated than expected.
+
+**6. Homes that did not sell matter too.** A home taken down and listed again a few weeks later may look new. Joined together, the two listings show the real time on the market and the first asking price.
+
+**7. Some sales mean something else.** A sale between relatives, a foreclosure or an income-restricted home may not show an open-market price. Leave it out unless there is a stated reason to keep it.
+
+**8. Thin evidence gets a wide range.** With few similar sales, a narrow range only looks exact. The report says how strong the evidence is, and the script refuses a range that is too narrow for it.
+
+The [full method](references/method.md) has the details, including starting amounts for adjustments. Those amounts come from work in Greater Boston. Replace them with your own.
+
+## Who does what
+
+- **The method** tells the AI what to look at and in what order.
+- **A small Python script** sorts the listing data, keeps asking prices out of the value, refuses a range the evidence cannot support, and builds the report.
+- **You** confirm the condition, the comps and the adjustments. The report stays marked as a draft until you do.
+
+What to list the home for and what to offer are later decisions. This project does not make them.
 
 ## Try it
 
-Download the project and open `examples/report.html` in a browser. To rebuild it yourself:
+You need Python 3.11 or later, an AI coding agent such as Claude Code or Codex, and listing data you are allowed to use.
 
-```sh
-python scripts/sale_cma.py prepare --subject examples/subject.json --input examples/listings.csv --out cases/demo-evidence.json
-python scripts/sale_cma.py report --evidence cases/demo-evidence.json --decision examples/decision.json --out cases/demo-report.html
-```
-
-## Try it on your own data
-
-1. Open this folder in your AI coding agent.
-2. Create `cases/my-home/` and put your listing file there. Git ignores that folder.
+1. Download the project and open the folder in your AI agent.
+2. Save your listing data as a CSV file in `cases/my-home/`. Include all statuses from about the past 18 months, and keep the homes that did not sell.
 3. Ask:
 
    > Read SKILL.md and tell me what this home is worth. 2 bed, 2 bath condo, about 1,050 square feet, one garage space, fee $465 a month. I have not been inside yet. The listing data is in cases/my-home/.
 
-Include the same kind of home, all statuses, from about the past 18 months. **Keep the expired, canceled and withdrawn listings.** They show asking prices that did not lead to a sale.
+[Running it](docs/running.md) covers rebuilding the sample, using your own listing API, and the tests.
 
-The agent will come back with questions, usually about condition. Review the comps and adjustments yourself before the report goes to a client. It is marked as a draft until you do.
+## Data and privacy
 
-## What it does with your data
+Make sure the terms of your data source let you use the data this way, including with an AI service. Being able to see a listing online does not settle that. Whatever the AI reads is sent to its provider.
 
-- Uses closed sales only for the value. An asking price cannot get in
-- Dates each sale by the day the price was agreed. If the data has no agreement date, it uses the closing date and marks it as an estimate
-- Joins listings of the same home when it was taken down and listed again, so you see the real time on the market and the first asking price
-- Takes seller concessions off the sold price
-- Marks sales that may not be open-market, such as income-restricted homes, foreclosures and estate sales
-- Works out how strong the evidence is, and refuses a range that looks more exact than the sales allow
-- With three or more sales, shows how far their median adjusted price moves when any one is left out
-- Asks for "what if" cases when nobody has been inside the home
-- Lists rows it could not read, so nothing disappears silently
-
-It does not read photos, decide condition, or replace a broker's judgment. The AI agent and you do that part, and the report shows the reasons. It also stays out of two later decisions: what to offer and what to list for.
-
-## Using your own API access
-
-Set the token in your terminal. Do not paste it into a chat or a file in this folder.
-
-```sh
-export SALE_CMA_TOKEN="your token"          # macOS, Linux
-$env:SALE_CMA_TOKEN = "your token"          # Windows PowerShell
-
-python scripts/sale_cma.py fetch --subject cases/my-home/subject.json --base-url https://YOUR-PROVIDER/PATH/Property --out cases/my-home/raw.json
-```
-
-Your data provider supplies the address. Access may need approval and may cost money.
-
-## Privacy
-
-Reports contain addresses. Send them privately and follow the terms of your data source. The [notes for client reports](references/client-report.md) explain how to word one, including describing the home and not the people.
-
-## Tests
-
-```sh
-python -m unittest discover -s tests
-```
+Reports contain addresses, so send them privately. The [notes for client reports](references/client-report.md) explain how to word one. Describe the home, not who should live there.
 
 [MIT license](LICENSE)
