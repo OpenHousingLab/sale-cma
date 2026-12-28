@@ -1,0 +1,9 @@
+cases/
+.env*
+__pycache__/
+*.pyc
+*.csv
+!examples/*.csv
+*.xlsx
+*.xls
+raw*.json

@@ -1,0 +1,157 @@
+{
+  "broker_reviewed": false,
+  "market_change": null,
+  "comps": [
+    {
+      "id": "D101",
+      "condition": "B",
+      "adjustments": [],
+      "note": "Same building, nearly the same size. The seller credited the buyer $7,000, so the price used is $680,000."
+    },
+    {
+      "id": "D102",
+      "condition": "B",
+      "adjustments": [
+        {
+          "reason": "It has a surface space. The subject has a garage space.",
+          "amount": 10000
+        }
+      ],
+      "note": "Close in size. The fee is paid quarterly and equals $465 a month, the same as the subject."
+    },
+    {
+      "id": "D103",
+      "condition": "A",
+      "adjustments": [
+        {
+          "reason": "The kitchen, baths and heating were replaced in 2039. The subject's kitchen and baths date from 2033.",
+          "amount": -35000
+        }
+      ],
+      "note": "Close in size, in better condition."
+    },
+    {
+      "id": "D104",
+      "condition": "B",
+      "adjustments": [],
+      "note": "Close in size and condition. The same unit had been listed at $719,000 in the spring and did not sell."
+    },
+    {
+      "id": "D105",
+      "condition": "B",
+      "adjustments": [
+        {
+          "reason": "It is 90 square feet larger. Extra space counted at about $365 a square foot, below the full price per square foot.",
+          "amount": -33000
+        }
+      ],
+      "note": "The largest of the five. It tests how much size matters."
+    },
+    {
+      "id": "D106",
+      "condition": null,
+      "adjustments": [],
+      "note": "Agreed ten months ago. Shown for context, not used for the value."
+    },
+    {
+      "id": "D108",
+      "condition": null,
+      "adjustments": [],
+      "note": "Sold under an affordable housing deed restriction. Not an open-market price, so not used."
+    },
+    {
+      "id": "D109",
+      "condition": null,
+      "adjustments": [],
+      "note": "New construction. A different market from a 2009 resale, so not used."
+    },
+    {
+      "id": "D201",
+      "condition": null,
+      "adjustments": [],
+      "note": "Taken down for 42 days and listed again at the same price. The days shown leave out the gap."
+    },
+    {
+      "id": "D202",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D203",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D211",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D212",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D301",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D302",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D303",
+      "condition": null,
+      "adjustments": [],
+      "note": "Came back at a lower price and sold for $680,000."
+    }
+  ],
+  "value": {
+    "low": 660000,
+    "likely": 680000,
+    "high": 700000,
+    "basis": [
+      "D101",
+      "D102",
+      "D103",
+      "D104",
+      "D105"
+    ],
+    "why": "Five recent sales land between $675,000 and $684,000 after adjustments. The sale in the same building and the one on Flintpetal Road needed no adjustment, and both come to $680,000."
+  },
+  "refused": {
+    "price": 719000,
+    "basis": [
+      "D303",
+      "D301"
+    ],
+    "why": "One home asked this for 43 days, came off the market and later sold for $680,000. Another asked $739,000 for 89 days and expired."
+  },
+  "what_if": [
+    {
+      "case": "The home shows more wear than its 2040 listing describes",
+      "change": [
+        -50000,
+        -30000
+      ],
+      "why": "That would put the home one step below the sales used here."
+    }
+  ],
+  "caveats": [
+    "Condition comes from listing remarks, for this home and for the sales. Nobody has been inside yet.",
+    "The condo association's budget, reserve fund and planned assessments have not been reviewed.",
+    "This home last sold for $640,000, agreed in August 2040. That is history, not one of the five sales."
+  ],
+  "questions": [
+    "Is the garage space deeded, and does it transfer with the unit?",
+    "Has anything changed in the home since the 2040 sale?"
+  ]
+}

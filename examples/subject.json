@@ -1,0 +1,29 @@
+{
+  "label": "16 Wispfern Lane, Unit 2 (fictional)",
+  "address": "16 Wispfern Lane",
+  "unit": "2",
+  "zip": "00001",
+  "zips": [
+    "00001"
+  ],
+  "beds": 2,
+  "baths": 2,
+  "sqft": 1050,
+  "lot_sqft": null,
+  "property_type": "Condominium",
+  "year_built": 2009,
+  "parking_spaces": 1,
+  "fee_monthly": 465,
+  "condition": "B",
+  "seen_in_person": false,
+  "as_of": "2041-07-10",
+  "current_ask": 710000,
+  "settings": {
+    "recent_days": 180,
+    "max_days": 365,
+    "relist_days": 60,
+    "stale_days": 45,
+    "size_percent": 30,
+    "min_closed": 3
+  }
+}

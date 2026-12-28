@@ -1,0 +1,157 @@
+{
+  "broker_reviewed": false,
+  "market_change": null,
+  "comps": [
+    {
+      "id": "D101",
+      "condition": "B",
+      "adjustments": [],
+      "note": "同一栋楼，面积几乎一样。卖家补贴了买家 $7,000，所以按 $680,000 算。"
+    },
+    {
+      "id": "D102",
+      "condition": "B",
+      "adjustments": [
+        {
+          "reason": "这套是地面车位，本房是车库车位。",
+          "amount": 10000
+        }
+      ],
+      "note": "面积接近。管理费按季度交，折合每月 $465，和本房一样。"
+    },
+    {
+      "id": "D103",
+      "condition": "A",
+      "adjustments": [
+        {
+          "reason": "这套的厨房、卫浴和暖气 2039 年换新，本房的厨房和卫浴是 2033 年更新的。",
+          "amount": -35000
+        }
+      ],
+      "note": "面积接近，房况更好。"
+    },
+    {
+      "id": "D104",
+      "condition": "B",
+      "adjustments": [],
+      "note": "面积和房况都接近。同一套房春天挂过 $719,000，没有卖掉。"
+    },
+    {
+      "id": "D105",
+      "condition": "B",
+      "adjustments": [
+        {
+          "reason": "这套大 90 平方英尺。多出的面积按每平方英尺约 $365 算，低于整套房的单价。",
+          "amount": -33000
+        }
+      ],
+      "note": "五套里面积最大，用来看面积差能影响多少。"
+    },
+    {
+      "id": "D106",
+      "condition": null,
+      "adjustments": [],
+      "note": "十个月前签约，只作背景，没有用来估值。"
+    },
+    {
+      "id": "D108",
+      "condition": null,
+      "adjustments": [],
+      "note": "有可负担住房的契约限制，不是公开市场价格，没有采用。"
+    },
+    {
+      "id": "D109",
+      "condition": null,
+      "adjustments": [],
+      "note": "新建房，和 2009 年的二手房不是同一个市场，没有采用。"
+    },
+    {
+      "id": "D201",
+      "condition": null,
+      "adjustments": [],
+      "note": "中间下架 42 天，又按原价重新挂牌。表中天数不含下架的那段。"
+    },
+    {
+      "id": "D202",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D203",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D211",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D212",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D301",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D302",
+      "condition": null,
+      "adjustments": [],
+      "note": null
+    },
+    {
+      "id": "D303",
+      "condition": null,
+      "adjustments": [],
+      "note": "后来降价重新挂牌，以 $680,000 成交。"
+    }
+  ],
+  "value": {
+    "low": 660000,
+    "likely": 680000,
+    "high": 700000,
+    "basis": [
+      "D101",
+      "D102",
+      "D103",
+      "D104",
+      "D105"
+    ],
+    "why": "五笔近期成交调整后在 $675,000 到 $684,000 之间。同楼那套和 Flintpetal Road 那套不用调整，都是 $680,000。"
+  },
+  "refused": {
+    "price": 719000,
+    "basis": [
+      "D303",
+      "D301"
+    ],
+    "why": "有一套按这个价挂了 43 天后下架，后来以 $680,000 卖出。另一套挂 $739,000，89 天后到期，没有卖掉。"
+  },
+  "what_if": [
+    {
+      "case": "实际状况比 2040 年房源介绍写的旧",
+      "change": [
+        -50000,
+        -30000
+      ],
+      "why": "那样的话，本房的房况比这几套参考成交低一档。"
+    }
+  ],
+  "caveats": [
+    "本房和参考成交的房况都来自房源介绍，还没有人进屋看过。",
+    "还没有看过 Condo 协会的预算、储备金和特别摊款计划。",
+    "本房上次以 $640,000 成交，2040 年 8 月签约。这是历史记录，不算在五笔参考成交里。"
+  ],
+  "questions": [
+    "车库车位有没有单独的产权，会不会随房一起转让？",
+    "2040 年成交以后，房子有没有变化？"
+  ]
+}

@@ -1,0 +1,27 @@
+Listing #,Street Address,Unit #,Town,Zip Code,Listing Status,List Price,Original Price,Sold Price,Seller Concessions,Bedrooms,Total Baths,Living Sq Ft,Finished Below Grade,Lot Sq Ft,Yr Built,Property Sub Type,Condo Fee,Fee Frequency,Parking Spaces,Garage Spaces,New Construction,Date Listed,Under Agreement Date,Closing Date,Off Date,Last Modified,Days Listed,Public Remarks
+D101,16 Wispfern Lane,4,Sampleton,00001,Sold,695000,,687000,7000,2,2,1062,,,2009,Condominium,465,Monthly,1,1,,2041-05-04,2041-05-18,2041-06-24,,,,One garage space. Kitchen and baths updated in 2034.
+D102,8 Mothglass Street,3,Sampleton,00001,Sold,675000,,665000,,2,2,1038,,,2009,Condominium,1395,Quarterly,1,0,,2041-04-05,2041-04-20,2041-05-28,,,,One surface parking space. Kitchen and baths updated in 2033.
+D103,22 Hollowquill Avenue,3,Sampleton,00001,Sold,715000,,718000,,2,2,1064,,,2009,Condominium,465,Monthly,1,1,,2041-03-23,2041-04-02,2041-05-11,,2041-05-13T10:00:00Z,,One garage space. Kitchen and baths replaced in 2039 along with the heating system.
+D104,31 Flintpetal Road,3,Sampleton,00001,Sold,682000,,680000,,2,2,1046,,,2009,Condominium,465,Monthly,1,1,,2041-05-20,2041-06-02,2041-07-02,,,,One garage space. Kitchen and baths updated in 2032.
+D105,9 Dewcinder Drive,3,Sampleton,00001,Sold,725000,,717000,,2,2,1140,,,2009,Condominium,465,Monthly,1,1,,2041-03-08,2041-04-04,2041-04-26,,,,One garage space. Kitchen and baths updated in 2033.
+D106,11 Larkweft Terrace,3,Sampleton,00001,Sold,665000,,654000,,2,2,1040,,,2009,Condominium,465,Monthly,1,1,,2040-08-16,2040-09-10,2040-10-15,,,,
+D107,38 Hushbriar Street,3,Sampleton,00001,Sold,660000,,649000,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2040-05-11,2040-06-18,2040-07-06,,,,
+D108,7 Mistshard Lane,3,Sampleton,00001,Sold,520000,,515000,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-02-08,,2041-04-07,,,,Deed-restricted affordable unit.
+D109,2 Frostdapple Court,3,Sampleton,00001,Sold,740000,,742000,,2,2,1100,,,2041,Condominium,465,Monthly,1,1,Yes,2041-03-29,2041-04-08,2041-05-07,,,,
+D110,19 Willowember Road,,Sampleton,00001,Sold,816000,,812000,,2,2,1050,,4700,2009,Single Family Residence,465,Monthly,1,1,,2041-05-04,2041-05-11,2041-06-21,,,,
+D111,4 Rainspindle Place,3,Sampleton,00001,Sold,599000,,597000,,1,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-05-04,2041-05-11,2041-06-22,,,,
+D112,7 Cloudthimble Terrace,3,Sampleton,00001,Sold,799000,,789000,,2,2,1500,,,2009,Condominium,465,Monthly,1,1,,2041-05-10,2041-05-20,2041-06-25,,,,
+D200,41 Glassmoss Avenue,3,Sampleton,00001,Withdrawn,715000,,,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-02-12,,,2041-04-02,,,
+D201,41 Glassmoss Avenue,3,Sampleton,00001,Active,715000,,,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-05-14,,,,,,
+D202,6 Brookquill Lane,3,Sampleton,00001,Price Changed,710000,730000,,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-05-24,,,,,,
+D203,3 Loomvine Court,3,Sampleton,00001,Active,726000,,,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-06-29,,,,,,
+D211,17 Tansywhorl Road,3,Sampleton,00001,Under Agreement,679000,,,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-06-21,2041-07-02,,,,,
+D212,21 Moonthread Drive,3,Sampleton,00001,Contingent,689000,,,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-06-25,2041-07-04,,,,,
+D301,44 Shellsedge Place,3,Sampleton,00001,Expired,739000,,,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-02-15,,,2041-05-15,,,
+D302,5 Rimepetal Avenue,3,Sampleton,00001,Canceled,705000,,,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-04-08,,,2041-06-10,,,
+D303,31 Flintpetal Road,3,Sampleton,00001,Withdrawn,719000,,,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-03-20,,,2041-05-02,,,
+D401,9 Dewcinder Drive,3,Sampleton,00001,Active,725000,,,,2,2,1140,,,2009,Condominium,465,Monthly,1,1,,2041-03-15,,,,,,
+D501,16 Wispfern Lane,2,Sampleton,00001,Sold,645000,,640000,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2040-08-01,2040-08-15,2040-09-20,,,,One garage space. Kitchen and baths updated in 2033 and well kept.
+D502,8 Swiftcairn Court,3,Sampleton,00001,Active,680000,,,,2,2,1050,,,2009,Condominium,465,Monthly,1,1,,2041-06-31,,,,,,
+D103,22 Hollowquill Avenue,3,Sampleton,00001,Active,715000,,,,2,2,1064,,,2009,Condominium,465,Monthly,1,1,,2041-03-23,,,,2041-03-30T10:00:00Z,,
+
