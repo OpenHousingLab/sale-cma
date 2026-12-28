@@ -60,4 +60,6 @@
 
 报告里有地址，请私下发送。报告怎么措辞，见[客户报告的注意事项](references/client-report.md)（英文）。只描述房子，不描述适合什么人住。
 
+[大波士顿卖房指南：Kelly Sells Boston](https://kellysellsboston.com/zh/sell/)
+
 [MIT 许可证](LICENSE)

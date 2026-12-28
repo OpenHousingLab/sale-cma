@@ -60,4 +60,6 @@ Make sure the terms of your data source let you use the data this way, including
 
 Reports contain addresses, so send them privately. The [notes for client reports](references/client-report.md) explain how to word one. Describe the home, not who should live there.
 
+[Home selling guides for Greater Boston at Kelly Sells Boston](https://kellysellsboston.com/en/sell/)
+
 [MIT license](LICENSE)
